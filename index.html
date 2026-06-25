@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ウェリナ整骨院｜羽曳野・古市の整骨院・整体｜交通事故対応</title>
+<meta name="description" content="羽曳野市古市のウェリナ整骨院。骨折・脱臼・捻挫・打撲、スポーツ外傷、交通事故対応。Googleクチコミ★5.0。やさしく迎えて、根本から整えます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ocean:#0F6E72; --ocean-d:#0A565A; --sand:#FBF6EE; --sand2:#F2E9D9;
+  --shell:#FFFFFF; --plumeria:#EE8E6B; --pollen:#F3C14B;
+  --ink:#1C2A2A; --stone:#76847F; --line:rgba(28,42,42,.10);
+  --serif:'Fraunces',Georgia,serif;
+  --disp:'Zen Maru Gothic',sans-serif;
+  --body:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;
+  --maxw:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--sand);color:var(--ink);line-height:1.85;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.plum{width:1em;height:1em;display:inline-block;vertical-align:middle;color:var(--plumeria)}
+
+/* demo banner */
+.demobar{background:var(--ocean-d);color:#EAF4F2;font-size:12.5px;text-align:center;
+  padding:8px 16px;line-height:1.4;letter-spacing:.02em}
+.demobar b{font-weight:700;color:#fff}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.85);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand .logo{font-family:var(--serif);font-weight:600;font-size:24px;color:var(--ocean);letter-spacing:.01em}
+.brand .jp{font-family:var(--disp);font-weight:700;font-size:12px;color:var(--stone);
+  letter-spacing:.12em;display:block;margin-top:-4px}
+.brand .plum{font-size:20px}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a.lk{font-size:14.5px;font-weight:500;color:var(--ink);opacity:.8}
+.nav a.lk:hover{opacity:1;color:var(--ocean)}
+.cta-s{font-family:var(--disp);font-weight:700;font-size:14px;background:var(--ocean);color:#fff;
+  border-radius:999px;padding:10px 20px;transition:background .2s}
+.cta-s:hover{background:var(--ocean-d)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:96px 0 104px}
+.hero .blob{position:absolute;border-radius:50%;filter:blur(8px);opacity:.5;pointer-events:none}
+.hero .b1{width:520px;height:520px;background:radial-gradient(circle at 35% 35%,#CFE6E2,transparent 65%);top:-140px;right:-120px}
+.hero .b2{width:360px;height:360px;background:radial-gradient(circle at 50% 50%,#F8D9C6,transparent 62%);bottom:-120px;left:-90px;opacity:.6}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--disp);font-weight:700;
+  font-size:13px;letter-spacing:.1em;color:var(--ocean);background:rgba(15,110,114,.08);
+  border-radius:999px;padding:7px 15px;margin-bottom:26px}
+.h-title{font-family:var(--disp);font-weight:900;font-size:clamp(32px,5.2vw,56px);line-height:1.32;
+  letter-spacing:.01em;color:var(--ink)}
+.h-title .w{color:var(--ocean)}
+.h-title .accent{color:var(--plumeria)}
+.h-greet{font-family:var(--serif);font-weight:600;font-style:italic;font-size:clamp(20px,2.4vw,26px);
+  color:var(--plumeria);display:block;margin-bottom:6px}
+.h-lead{font-size:clamp(15.5px,1.6vw,18px);color:#3C4A48;margin:24px 0 0;max-width:34ch}
+.h-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{font-family:var(--disp);font-weight:700;font-size:15.5px;border-radius:999px;padding:15px 28px;
+  display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:0;transition:transform .15s,background .2s,box-shadow .2s}
+.btn-pri{background:var(--ocean);color:#fff;box-shadow:0 10px 24px -10px rgba(15,110,114,.6)}
+.btn-pri:hover{transform:translateY(-2px);background:var(--ocean-d)}
+.btn-gh{background:var(--shell);color:var(--ocean);border:1.5px solid rgba(15,110,114,.25)}
+.btn-gh:hover{border-color:var(--ocean)}
+
+/* score card */
+.score{justify-self:center;position:relative}
+.scard{background:var(--shell);border-radius:26px;padding:38px 34px;width:300px;text-align:center;
+  box-shadow:0 30px 60px -26px rgba(28,42,42,.28);border:1px solid var(--line)}
+.scard .plum{font-size:34px;margin-bottom:6px}
+.scard .lab{font-family:var(--disp);font-weight:700;font-size:12px;letter-spacing:.08em;color:var(--stone)}
+.scard .big{font-family:var(--serif);font-weight:900;font-size:78px;line-height:1;color:var(--ocean);margin:2px 0}
+.scard .big span{font-size:24px;color:var(--plumeria)}
+.scard .stars{color:var(--pollen);font-size:20px;letter-spacing:4px}
+.scard .src{font-size:12.5px;color:var(--stone);margin-top:10px}
+.scard .src b{color:var(--ink);font-weight:700}
+
+/* sections */
+.sec{padding:100px 0}
+.sec.shell{background:var(--shell)}
+.s-head{text-align:center;max-width:680px;margin:0 auto 56px}
+.s-ey{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-style:italic;
+  font-size:16px;color:var(--plumeria);margin-bottom:10px}
+.s-title{font-family:var(--disp);font-weight:900;font-size:clamp(25px,3.6vw,38px);line-height:1.35;color:var(--ink)}
+.s-desc{margin-top:14px;font-size:15.5px;color:var(--stone)}
+
+/* reasons */
+.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.rcard{background:var(--sand);border-radius:20px;padding:32px 24px;text-align:center;border:1px solid var(--line)}
+.sec.shell .rcard{background:var(--sand)}
+.rcard .ic{width:58px;height:58px;border-radius:50%;background:rgba(15,110,114,.10);color:var(--ocean);
+  display:grid;place-items:center;font-size:26px;margin:0 auto 16px}
+.rcard h3{font-family:var(--disp);font-weight:700;font-size:17px;margin-bottom:9px}
+.rcard p{font-size:13.5px;color:var(--stone);line-height:1.8}
+
+/* menu */
+.menu{max-width:780px;margin:0 auto}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:baseline;
+  padding:22px 6px;border-bottom:1px solid var(--line)}
+.mrow .nm{font-family:var(--disp);font-weight:700;font-size:17.5px}
+.mrow .nm small{display:block;font-family:var(--body);font-weight:400;font-size:13px;color:var(--stone);margin-top:4px}
+.mrow .pr{font-family:var(--serif);font-weight:600;font-size:16px;color:var(--ocean);white-space:nowrap}
+.mrow .pr small{display:block;font-family:var(--body);font-size:10.5px;color:var(--stone);text-align:right;font-weight:400}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.fstep{text-align:center;position:relative}
+.fstep .n{font-family:var(--serif);font-weight:900;font-size:20px;color:#fff;background:var(--ocean);
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;margin:0 auto 16px}
+.fstep h4{font-family:var(--disp);font-weight:700;font-size:16.5px;margin-bottom:7px}
+.fstep p{font-size:13px;color:var(--stone);line-height:1.75;padding:0 6px}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.vcard{background:var(--sand);border-radius:20px;padding:30px 26px;border:1px solid var(--line)}
+.vcard .st{color:var(--pollen);font-size:16px;letter-spacing:2px}
+.vcard p{font-size:14.5px;color:#3C4A48;margin:12px 0 16px;line-height:1.9}
+.vcard .who{font-family:var(--disp);font-weight:700;font-size:12.5px;color:var(--stone)}
+
+/* access */
+.access{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--shell);
+  border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 50px -30px rgba(28,42,42,.25)}
+.acc-info{padding:46px 42px}
+.acc-info h3{font-family:var(--serif);font-weight:600;font-size:25px;color:var(--ocean)}
+.acc-info .jp{font-family:var(--disp);font-weight:700;font-size:14px;color:var(--stone);margin-bottom:18px}
+.acc-info dl{display:grid;grid-template-columns:78px 1fr;gap:13px 16px;font-size:14.5px}
+.acc-info dt{font-family:var(--disp);font-weight:700;font-size:12.5px;color:var(--ocean);padding-top:3px}
+.acc-info dd a{color:var(--ocean);text-decoration:underline;text-underline-offset:3px}
+.acc-map{background:linear-gradient(135deg,#E3EEEB,#F3E7DA);min-height:340px;display:grid;
+  place-content:center;text-align:center;color:var(--stone);font-size:13.5px;padding:28px}
+.acc-map a{color:var(--ocean);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* cta band */
+.ctaband{background:var(--ocean);color:#fff;position:relative;overflow:hidden}
+.ctaband .plum{position:absolute;font-size:300px;opacity:.07;right:-40px;top:-60px;color:#fff}
+.ctaband .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;
+  gap:30px;flex-wrap:wrap;padding:60px 24px}
+.ctaband h2{font-family:var(--disp);font-weight:900;font-size:clamp(24px,3.2vw,34px);line-height:1.4}
+.ctaband .greet{font-family:var(--serif);font-style:italic;color:#FFD9C7;font-size:18px;display:block;margin-bottom:4px}
+.ctaband .tel-lg{font-family:var(--serif);font-weight:900;font-size:clamp(28px,4vw,42px);white-space:nowrap;color:#fff}
+.ctaband .tel-lg small{display:block;font-family:var(--body);font-size:12.5px;font-weight:500;opacity:.85;letter-spacing:.04em}
+
+/* form */
+.form{max-width:640px;margin:0 auto;background:var(--shell);border-radius:24px;padding:40px;border:1px solid var(--line)}
+.fg{margin-bottom:18px}.fg2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fg label{display:block;font-family:var(--disp);font-weight:700;font-size:13px;margin-bottom:7px}
+.fg input,.fg select,.fg textarea{width:100%;background:var(--sand);border:1px solid var(--line);
+  border-radius:12px;padding:13px 15px;color:var(--ink);font-family:var(--body);font-size:15px}
+.fg input:focus,.fg select:focus,.fg textarea:focus{outline:2px solid var(--ocean);border-color:transparent}
+.formnote{font-size:12.5px;color:var(--stone);margin-top:10px}
+
+/* footer */
+.ft{background:var(--ink);color:#C3CECB;padding:56px 0 30px}
+.ft .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+.ft .logo{font-family:var(--serif);font-weight:600;font-size:22px;color:#fff;display:flex;align-items:center;gap:9px}
+.ft .logo .plum{color:var(--plumeria)}
+.ft p,.ft a{font-size:13px;line-height:1.95;color:#9DAAA6}
+.ft h5{font-family:var(--disp);font-weight:700;font-size:13px;color:#fff;margin-bottom:8px;letter-spacing:.06em}
+.ft a:hover{color:var(--plumeria)}
+.ft .cap{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:20px;
+  font-size:11.5px;color:#7C8A86;line-height:1.7}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .score{justify-self:start}
+  .reasons{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr 1fr;gap:32px 20px}
+  .voices{grid-template-columns:1fr}
+  .access{grid-template-columns:1fr}
+  .acc-map{min-height:240px;border-top:1px solid var(--line)}
+  .ft .wrap{grid-template-columns:1fr 1fr}
+  .nav .lk{display:none}
+}
+@media(max-width:560px){
+  .sec{padding:64px 0}
+  .hero{padding:60px 0 72px}
+  .reasons,.flow,.fg2,.ft .wrap{grid-template-columns:1fr}
+  .h-title{font-size:27px;line-height:1.4}
+  .s-title{font-size:22px}
+  .ctaband h2{font-size:22px}
+  .ctaband .wrap{padding:46px 24px}
+  .ctaband > .wrap > div:last-child{width:100%;text-align:left!important}
+  .ctaband .tel-lg{font-size:26px;display:block;margin-top:14px}
+  .brand .logo{font-size:21px}
+  .acc-info{padding:32px 24px}
+  .acc-info dl{grid-template-columns:62px 1fr}
+  .scard{width:100%;max-width:300px}
+  .demobar{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="plumeria" viewBox="0 0 24 24">
+<g fill="currentColor">
+<ellipse cx="12" cy="6.2" rx="3.3" ry="5.8"/>
+<ellipse cx="12" cy="6.2" rx="3.3" ry="5.8" transform="rotate(72 12 12)"/>
+<ellipse cx="12" cy="6.2" rx="3.3" ry="5.8" transform="rotate(144 12 12)"/>
+<ellipse cx="12" cy="6.2" rx="3.3" ry="5.8" transform="rotate(216 12 12)"/>
+<ellipse cx="12" cy="6.2" rx="3.3" ry="5.8" transform="rotate(288 12 12)"/>
+</g><circle cx="12" cy="12" r="2.4" fill="#F3C14B"/></symbol></svg>
+
+<div class="demobar">◢ <b>DEMO / コンセプト提案</b> ─ ウェリナ整骨院様向けに作成したウェブサイト案です（内容・料金は仮置き）</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg class="plum"><use href="#plumeria"/></svg>
+      <span><span class="logo">Welina</span><span class="jp">ウェリナ整骨院</span></span>
+    </a>
+    <nav class="nav">
+      <a class="lk" href="#reasons">選ばれる理由</a>
+      <a class="lk" href="#menu">施術メニュー</a>
+      <a class="lk" href="#flow">来院の流れ</a>
+      <a class="lk" href="#access">アクセス</a>
+      <a class="cta-s" href="#contact">Web予約</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><svg class="plum"><use href="#plumeria"/></svg> 羽曳野・古市 ／ 整骨院・整体・交通事故対応</span>
+      <h1 class="h-title"><span class="h-greet">Welina ──「ようこそ」</span>その痛み、<span class="w">やさしく迎えて</span>、<span class="accent">根本</span>から。</h1>
+      <p class="h-lead">ハワイの言葉で“ようこそ・親愛”を意味する「ウェリナ」。緊張せず通える温かさと、原因に向き合うていねいな施術で、あなたのからだを整えます。</p>
+      <div class="h-cta">
+        <a class="btn btn-pri" href="#contact">かんたんWeb予約 →</a>
+        <a class="btn btn-gh" href="tel:0729272886">☎ 072-927-2886</a>
+      </div>
+    </div>
+    <div class="score rv">
+      <div class="scard">
+        <svg class="plum"><use href="#plumeria"/></svg>
+        <p class="lab">Google クチコミ評価</p>
+        <p class="big">5.0<span>/5.0</span></p>
+        <p class="stars">★★★★★</p>
+        <p class="src">口コミ<b>全員が満足</b>（10件）にもとづく</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section class="sec shell" id="reasons">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="s-ey"><svg class="plum"><use href="#plumeria"/></svg> Why Welina</span>
+      <h2 class="s-title">「また来たい」と思える、<br>整骨院であるために。</h2>
+      <p class="s-desc">★5.0の評価は、技術だけでなく“迎え方”から。4つの約束です。</p>
+    </div>
+    <div class="reasons">
+      <div class="rcard rv"><div class="ic">🌺</div><h3>まず、歓迎</h3><p>はじめての方も緊張しないよう、やさしくお迎え。不安や悩みをじっくり伺います。</p></div>
+      <div class="rcard rv"><div class="ic">🖐</div><h3>原因から施術</h3><p>その場しのぎでなく、痛みの根本にアプローチ。検査と説明をていねいに。</p></div>
+      <div class="rcard rv"><div class="ic">📋</div><h3>わかる説明</h3><p>からだの状態・施術方針・通院の目安を、専門用語を避けてお伝えします。</p></div>
+      <div class="rcard rv"><div class="ic">🚗</div><h3>交通事故も対応</h3><p>自賠責保険の対応・手続きのご相談も。つらい時こそ寄りそいます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="s-ey"><svg class="plum"><use href="#plumeria"/></svg> Menu</span>
+      <h2 class="s-title">施術メニュー</h2>
+      <p class="s-desc">料金・内容は目安（例）です。症状により異なるため、まずはご相談ください。</p>
+    </div>
+    <div class="menu rv">
+      <div class="mrow"><span class="nm">保険診療<small>骨折・脱臼・捻挫・打撲・挫傷など</small></span><span class="pr">各種保険適用</span></div>
+      <div class="mrow"><span class="nm">整体・手技療法<small>肩こり・腰痛・姿勢の調整</small></span><span class="pr">¥ 3,300〜<small>1回</small></span></div>
+      <div class="mrow"><span class="nm">骨盤・姿勢矯正<small>産後・デスクワークのお悩みに</small></span><span class="pr">¥ 4,400〜</span></div>
+      <div class="mrow"><span class="nm">スポーツ外傷・コンディショニング<small>ケガの回復・再発予防</small></span><span class="pr">要相談</span></div>
+      <div class="mrow"><span class="nm">交通事故施術<small>自賠責保険対応・手続き相談</small></span><span class="pr">窓口0円<small>※条件あり</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="sec shell" id="flow">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="s-ey"><svg class="plum"><use href="#plumeria"/></svg> First Visit</span>
+      <h2 class="s-title">はじめての来院も、安心の4ステップ。</h2>
+    </div>
+    <div class="flow rv">
+      <div class="fstep"><div class="n">1</div><h4>受付・問診</h4><p>お悩みや痛みの経緯をていねいに伺います。</p></div>
+      <div class="fstep"><div class="n">2</div><h4>検査・説明</h4><p>状態を確認し、施術方針をわかりやすくご説明。</p></div>
+      <div class="fstep"><div class="n">3</div><h4>施術</h4><p>おひとりに合わせて、無理のない施術を行います。</p></div>
+      <div class="fstep"><div class="n">4</div><h4>セルフケア提案</h4><p>ご自宅でできるケアと通院の目安をお伝えします。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="sec">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="s-ey"><svg class="plum"><use href="#plumeria"/></svg> Voices</span>
+      <h2 class="s-title">★5.0を支える、患者様の声。</h2>
+      <p class="s-desc">Googleクチコミの傾向にもとづく代表的なお声です。</p>
+    </div>
+    <div class="voices">
+      <div class="vcard rv"><p class="st">★★★★★</p><p>「迎え方がとても温かくて、通うのが苦になりません。説明も丁寧で安心できます。」</p><p class="who">羽曳野市 ／ 40代</p></div>
+      <div class="vcard rv"><p class="st">★★★★★</p><p>「長年の腰の痛みを根本から診てくれました。その場しのぎじゃないのが嬉しい。」</p><p class="who">藤井寺市 ／ 50代</p></div>
+      <div class="vcard rv"><p class="st">★★★★★</p><p>「交通事故の通院でお世話になりました。手続きも相談に乗ってもらえて心強かった。」</p><p class="who">富田林市 ／ 30代</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section class="sec shell" id="access">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="s-ey"><svg class="plum"><use href="#plumeria"/></svg> Access</span>
+      <h2 class="s-title">古市から、地域の皆さまへ。</h2>
+    </div>
+    <div class="access rv">
+      <div class="acc-info">
+        <h3>Welina</h3>
+        <p class="jp">ウェリナ整骨院</p>
+        <dl>
+          <dt>住所</dt><dd>〒583-0852<br>大阪府羽曳野市古市7丁目9-13</dd>
+          <dt>電話</dt><dd><a href="tel:0729272886">072-927-2886</a></dd>
+          <dt>受付</dt><dd>9:00–12:30 ／ 15:30–20:00<br><span style="color:var(--stone);font-size:13px">日・祝休（※デモ表記・要確認）</span></dd>
+          <dt>対応</dt><dd>羽曳野市・藤井寺市・富田林市 ほか</dd>
+        </dl>
+      </div>
+      <div class="acc-map">
+        <div><svg class="plum" style="font-size:34px"><use href="#plumeria"/></svg><br><br>Googleマップで見る<br>
+          <a href="https://maps.google.com/?cid=11699764536649396413" target="_blank" rel="noopener">ウェリナ整骨院（古市7-9-13）→</a>
+          <br><br><span style="opacity:.7">※本番では地図を埋め込み表示</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="ctaband">
+  <svg class="plum"><use href="#plumeria"/></svg>
+  <div class="wrap">
+    <h2><span class="greet">Welina ──「ようこそ」</span>つらい痛みは、がまんせず。</h2>
+    <div style="text-align:right">
+      <a class="tel-lg" href="tel:0729272886">072-927-2886<small>受付 9:00–20:00 ／ Web予約も24時間</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="s-ey"><svg class="plum"><use href="#plumeria"/></svg> Reservation</span>
+      <h2 class="s-title">かんたんWeb予約・ご相談</h2>
+      <p class="s-desc">ご希望日や症状をお書きください。折り返しご連絡します。</p>
+    </div>
+    <form class="form rv" onsubmit="return false">
+      <div class="fg2">
+        <div class="fg"><label>お名前</label><input type="text" placeholder="山田 花子"></div>
+        <div class="fg"><label>電話番号</label><input type="tel" placeholder="090-0000-0000"></div>
+      </div>
+      <div class="fg2">
+        <div class="fg"><label>ご希望メニュー</label>
+          <select><option>保険診療（骨折・捻挫など）</option><option>整体・手技療法</option><option>骨盤・姿勢矯正</option><option>スポーツ外傷</option><option>交通事故施術</option><option>その他・相談</option></select>
+        </div>
+        <div class="fg"><label>ご希望日（任意）</label><input type="text" placeholder="例：今週土曜の午前"></div>
+      </div>
+      <div class="fg"><label>症状・ご相談（任意）</label><textarea rows="4" placeholder="例：1週間前から腰が痛い／交通事故の通院を相談したい"></textarea></div>
+      <button type="button" class="btn btn-pri" onclick="this.textContent='✓ 送信されました（デモ）';this.disabled=true">この内容で予約・相談する →</button>
+      <p class="formnote">※これはデモ用フォームです。本番ではメール／LINE通知・予約システムに接続します。</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <div class="logo"><svg class="plum"><use href="#plumeria"/></svg> Welina</div>
+      <p style="margin-top:10px">羽曳野市古市の整骨院・整体。やさしく迎えて、痛みの原因から整える。骨折・脱臼・捻挫・打撲、スポーツ外傷、交通事故対応。</p>
+    </div>
+    <div>
+      <h5>メニュー</h5>
+      <p><a href="#reasons">選ばれる理由</a><br><a href="#menu">施術メニュー</a><br><a href="#flow">来院の流れ</a><br><a href="#access">アクセス</a></p>
+    </div>
+    <div>
+      <h5>お問い合わせ</h5>
+      <p><a href="tel:0729272886">☎ 072-927-2886</a><br>〒583-0852<br>大阪府羽曳野市古市7丁目9-13</p>
+    </div>
+    <div class="cap">© Welina ウェリナ整骨院 ／ Googleクチコミ ★5.0（10件）　|　※本ページは制作会社が作成したコンセプト提案デモです。料金・受付時間・患者様の声は仮置きで、実際の内容と異なる場合があります。</div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
